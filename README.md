@@ -43,13 +43,9 @@ Motila, Gestión de Glosas y Recargo están en producción o en uso, y su códig
 
 **Datos e infraestructura** · <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,docker,githubactions,cloudflare,linux" height="32" alt="PostgreSQL, MySQL, MongoDB, Supabase, Docker, GitHub Actions, Cloudflare, Linux">
 
-## Actividad
+## Lenguajes
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
-    <img src="./profile/stats-light.svg" alt="Estadísticas de GitHub" height="165">
-  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/langs-dark.svg">
     <img src="./profile/langs-light.svg" alt="Lenguajes más usados" height="165">

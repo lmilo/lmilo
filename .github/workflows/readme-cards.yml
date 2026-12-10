@@ -12,26 +12,10 @@ jobs:
   cards:
     runs-on: ubuntu-latest
     env:
-      # GRS_TOKEN (PAT con lectura de repos) permite sumar la actividad privada con count_private=true&include_all_commits=true; GITHUB_TOKEN no tiene acceso a esas consultas.
+      # Con un PAT en GRS_TOKEN se puede volver a agregar la tarjeta de stats (GITHUB_TOKEN no alcanza).
       CARDS_TOKEN: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-
-      - name: Stats claro
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&theme=default
-          path: profile/stats-light.svg
-          token: ${{ env.CARDS_TOKEN }}
-
-      - name: Stats oscuro
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&theme=dark&bg_color=0d1117
-          path: profile/stats-dark.svg
-          token: ${{ env.CARDS_TOKEN }}
 
       - name: Lenguajes claro
         uses: readme-tools/github-readme-stats-action@v1

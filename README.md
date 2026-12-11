@@ -30,10 +30,11 @@ Motila, Gestión de Glosas y Recargo están en producción o en uso, y su códig
 
 ## Experiencia
 
-**Desarrollador fullstack · Laboratorio Clínico Hematológico**
-- Sistema de multicolas para la atención de pacientes y la gestión de turnos en varias sedes.
-- Aplicación para parametrizar exámenes deportivos, con cálculos automáticos a partir de fórmulas configurables.
-- Front modular con micro frontends, despliegue automatizado y endurecimiento de la seguridad interna.
+**Desarrollador fullstack · Laboratorio Clínico Hematológico** · jun 2025 – hoy
+- Admisión de pacientes en varias sedes: registro, cola de espera, agenda por consultorio y profesional, cobro y orden de laboratorio (Nuxt 4 + FastAPI + Postgres).
+- Toma de muestras a domicilio: armado de rutas con paradas y app para el personal en ruta.
+- Sistema de laboratorio para una clínica de medicina deportiva: valoraciones, ECG, zonas de frecuencia cardiaca e informes que se calculan a partir de las pruebas.
+- Inicio de sesión único (SSO) y permisos por rol para dos marcas, con backend en Rust; tablero financiero con analítica de facturación.
 
 ## Stack
 
@@ -78,7 +79,7 @@ I build software for real businesses: scheduling, point of sale, healthcare work
 - **empleo-kit**: ATS-friendly résumé and assisted job search for Latin American job boards. Python. [Repo](https://github.com/lmilo/empleo-kit)
 - **Biblioteca**: personal library PWA with barcode scanning. React, Supabase. [Demo](https://biblioteca-digital-dusky.vercel.app)
 
-**Experience**: full-stack developer at Laboratorio Clínico Hematológico. I built a multi-queue patient flow and turn management system across sites, and a sports-exam configuration app with formula-driven calculations. I also worked on micro frontends and on deployment automation.
+**Experience**: full-stack developer at Laboratorio Clínico Hematológico (Jun 2025 – present). Multi-site patient admission (queue, scheduling, billing, lab orders), home-sample routing, a lab information system for a sports-medicine clinic, and SSO with role-based access in Rust.
 
 **Education**: Systems Engineering at Tecnológico de Antioquia (in progress). Software Analysis and Development technologist at SENA.
 

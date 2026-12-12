@@ -18,12 +18,12 @@ Me ocupo de todo el sistema: modelo de datos, API, interfaz, despliegue y prueba
 <!-- proyectos:inicio -->
 | Proyecto | Qué resuelve | Stack | Ver |
 |---|---|---|---|
+| **baluarte** | Plugin de Claude Code y CLI que audita la seguridad de tus propios proyectos: combina escáneres con un agente y declara, por control (ASVS 5.0, OWASP Top 10), qué cumple, qué falla y qué no se verificó. | Python · uv · Claude Code | [Repo](https://github.com/lmilo/baluarte) |
+| **Comal Azul** | Comandas y pedido por QR para bares y restaurantes: mesera, cocina y caja en un solo flujo, con cada negocio aislado en la base de datos con RLS de Postgres. 554 tests. | Nuxt 4 · Drizzle · PostgreSQL | [Repo](https://github.com/lmilo/restaurante-demo) |
+| **Gestor de Fincas** | Organiza paseos de finca entre amigos: calcula el mercado según quién confirmó, compara precios entre supermercados y liquida cuánto le toca a cada uno. | Nuxt 4 · Drizzle · PostgreSQL | [Repo](https://github.com/lmilo/gestor-fincas) · [Demo](https://gestor-fincas.onrender.com) · [Caso](https://camilorc.netlify.app/trabajo/gestor-fincas/) |
 | **Motila** | Agendamiento multi-tenant para barberías. Si dos clientes piden el mismo turno al mismo tiempo, la base de datos garantiza que solo uno lo obtiene. | FastAPI · SQLAlchemy async · PostgreSQL · Nuxt 4 | [Caso](https://camilorc.netlify.app/trabajo/motila/) |
-| **Gestión de Glosas** | Seguimiento de las objeciones de las aseguradoras a facturas médicas, con un calendario de revisión por entidad que el sistema hace cumplir, festivos incluidos. | Nuxt 4 · Drizzle · PostgreSQL | [Caso](https://camilorc.netlify.app/trabajo/gestion-glosas/) |
-| **Recargo** | App para trabajadores por turnos: clasifica cada hora según el Código Sustantivo del Trabajo y calcula cuánto vale. Tiene 261 casos de prueba. | Expo · React Native · TypeScript | [Caso](https://camilorc.netlify.app/trabajo/recargo/) |
 | **Cocina a Mano** | Inventario de despensa que avisa antes de que algo se venza y ordena las recetas según lo que ya tienes. | Expo · Cloudflare Workers · Gemini | [Repo](https://github.com/lmilo/CocinaMano) · [Caso](https://camilorc.netlify.app/trabajo/cocina-a-mano/) |
 | **empleo-kit** | Hoja de vida compatible con ATS y búsqueda asistida de empleo en Computrabajo, elempleo, Magneto y el SPE. | Python · uv · Claude Code | [Repo](https://github.com/lmilo/empleo-kit) |
-| **Biblioteca** | Biblioteca personal PWA: escanea el código de barras de un libro y lo ordena con arrastrar y soltar. | React · Vite · Supabase | [Repo](https://github.com/lmilo/biblioteca) · [Demo](https://biblioteca-digital-dusky.vercel.app) |
 <!-- proyectos:fin -->
 
 Motila, Gestión de Glosas y Recargo están en producción o en uso, y su código es privado. El caso de estudio de cada uno explica las decisiones técnicas.

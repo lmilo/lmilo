@@ -72,12 +72,12 @@ Motila, Gestión de Glosas y Recargo están en producción o en uso, y su códig
 I build software for real businesses: scheduling, point of sale, healthcare workflows and mobile apps. I own the whole system: data model, API, UI, deployment and tests.
 
 **Selected work**
+- **baluarte**: Claude Code plugin and CLI that audits the security of your own projects. It pairs scanners with an agent and states, per control (ASVS 5.0, OWASP Top 10), what passes, what fails and what was not verified. Python, uv. [Repo](https://github.com/lmilo/baluarte)
+- **Comal Azul**: QR ordering and kitchen tickets for bars and restaurants: waiter, kitchen and cashier in one flow, each business isolated in the database with Postgres RLS. 554 tests. Nuxt 4, Drizzle, PostgreSQL. [Repo](https://github.com/lmilo/restaurante-demo)
+- **Gestor de Fincas**: plans weekend trips with friends: sizes the grocery list by who confirmed, compares supermarket prices and settles what each person owes. Nuxt 4, Drizzle, PostgreSQL. [Repo](https://github.com/lmilo/gestor-fincas) · [Demo](https://gestor-fincas.onrender.com)
 - **Motila**: multi-tenant booking for barbershops. When two clients request the same slot at the same moment, the database guarantees only one gets it. FastAPI, async SQLAlchemy, PostgreSQL, Nuxt 4. [Case study](https://camilorc.netlify.app/en/trabajo/motila/)
-- **Gestión de Glosas**: tracks insurer objections to medical invoices, with a per-insurer review calendar the system enforces, holidays included. Nuxt 4, Drizzle, PostgreSQL. [Case study](https://camilorc.netlify.app/en/trabajo/gestion-glosas/)
-- **Recargo**: for shift workers in Colombia. It classifies every hour under the labor code and computes its pay, backed by 261 test cases. Expo, React Native. [Case study](https://camilorc.netlify.app/en/trabajo/recargo/)
 - **Cocina a Mano**: pantry tracker that warns before food expires and ranks recipes by what you already have. Expo, Cloudflare Workers, Gemini. [Repo](https://github.com/lmilo/CocinaMano)
 - **empleo-kit**: ATS-friendly résumé and assisted job search for Latin American job boards. Python. [Repo](https://github.com/lmilo/empleo-kit)
-- **Biblioteca**: personal library PWA with barcode scanning. React, Supabase. [Demo](https://biblioteca-digital-dusky.vercel.app)
 
 **Experience**: full-stack developer at Laboratorio Clínico Hematológico (Jun 2025 – present). Multi-site patient admission (queue, scheduling, billing, lab orders), home-sample routing, a lab information system for a sports-medicine clinic, and SSO with role-based access in Rust.
 
